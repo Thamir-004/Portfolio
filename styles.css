@@ -1,0 +1,330 @@
+/* Modern futuristic theme with glowing gradients and geometric style */
+
+:root {
+  --primary-gradient: linear-gradient(135deg, #8a2be2, #00bcd4);
+  --bg-color: #0b0c2a;
+  --text-color: #e0e0e0;
+  --accent-color: #00f0ff;
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --blur: blur(10px);
+  --font: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--font);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: var(--glass-bg);
+  backdrop-filter: var(--blur);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.navbar nav a {
+  margin-left: 1.5rem;
+  color: var(--accent-color);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 4rem 2rem;
+  background: radial-gradient(circle at top, rgba(0,255,255,0.05), transparent 80%);
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  color: #aaa;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0.5rem 0;
+}
+
+.tagline {
+  max-width: 600px;
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  color: #c0c0c0;
+}
+
+.hero-buttons {
+  margin-top: 2rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 0.7rem 1.4rem;
+  border: none;
+  border-radius: 30px;
+  background: var(--primary-gradient);
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--accent-color);
+  color: var(--accent-color);
+}
+
+.hero-image img {
+  width: 250px;
+  height: 250px;
+ 
+  margin-top: 2rem;
+  
+  padding: 5px;
+}
+
+.section {
+  padding: 4rem 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.section h2 {
+  font-size: 1.8rem;
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.about-terminal {
+ 
+  font-family: monospace;
+ 
+}
+
+.terminal-header {
+  background: #111;
+  padding: 0.5rem 1rem;
+  color: #0ff;
+  font-weight: bold;
+}
+
+.terminal-body {
+  padding: 1rem;
+  white-space: pre-wrap;
+}
+
+.skills-diagram {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.skill {
+  width: 100px;
+  height: 100px;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 240, 255, 0.2);
+  backdrop-filter: var(--blur);
+  box-shadow: 0 0 20px rgba(0,255,255,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: white;
+  font-size: 0.9rem;
+  position: relative;
+  text-align: center;
+}
+
+.skill::before {
+  content: "";
+  width: 40px;
+  height: 40px;
+  background-image: var(--icon);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.contact a {
+  color: var(--accent-color);
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+h4{
+color: #99e6ff;
+
+}
+.contact-section {
+  background: radial-gradient(circle at center, rgba(0, 255, 255, 0.02), transparent 80%);
+}
+
+.contact-form {
+  
+  backdrop-filter: var(--blur);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 0 20px rgba(0,255,255,0.1);
+  color: var(--text-color);
+  max-width: 600px;
+  margin: auto;
+}
+
+.contact-form label {
+  display: block;
+  margin-top: 1rem;
+  margin-bottom: 0.3rem;
+  font-weight: bold;
+  color: var(--accent-color);
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.8rem;
+ background: rgba(255, 255, 255, 0.03);
+border: 1px solid rgba(0, 240, 255, 0.2);
+  border-radius: 8px;
+  color: var(--text-color);
+  font-family: var(--font);
+  font-size: 1rem;
+  transition: border 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--accent-color);
+  outline: none;
+ 
+}
+
+.contact-form button {
+  margin-top: 1.5rem;
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  background: var(--primary-gradient);
+  color: white;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.2s;
+}
+
+.contact-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,255,255,0.3);
+}
+.projects-section {
+  background: radial-gradient(circle at center, rgba(0, 255, 255, 0.02), transparent 80%);
+}
+
+.projects-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.project-card {
+  width: 250px;
+  padding: 1.5rem;
+  background: var(--glass-bg);
+  backdrop-filter: var(--blur);
+  border-radius: 16px;
+  box-shadow: 0 0 12px rgba(0, 255, 255, 0.1);
+  color: var(--text-color);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 4px 16px rgba(0, 255, 255, 0.2);
+}
+
+.project-icon {
+  content: "";
+  width: 40px;
+  height: 40px;
+  background-image: var(--icon);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: block;
+  margin: 0 auto 1rem auto;
+}
+
+.project-card h3 {
+  font-size: 1.2rem;
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.5rem;
+}
+
+.project-card p {
+  font-size: 0.95rem;
+  color: #ccc;
+  line-height: 1.4;
+}
+
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    text-align: left;
+  }
+
+  .hero-image {
+    margin-top: 0;
+  }
+
+  .hero-text {
+    max-width: 500px;
+  }
+}
